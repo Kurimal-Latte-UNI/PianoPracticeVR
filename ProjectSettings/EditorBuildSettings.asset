@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/PianoVRScene.unity
+    guid: 36ca65099554dd84bbbf3bce1df4dc61
+  m_configObjects:
+    Unity.XR.Oculus.Settings: {fileID: 11400000, guid: 9b1a95cc204df9a479b95ee4d5b1fded, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+    com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: 4df99760ba71ce84c97448222ba27840, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: a116164c743138b42a93201d9ef79b7e, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: b44fe8b415860e043aff20b0e9eaeb36, type: 2}
+  m_UseUCBPForAssetBundles: 0
